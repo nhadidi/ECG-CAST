@@ -1,0 +1,38 @@
+{
+  "training": {
+    "model_hz": 250,
+    "s4_layers": 4,
+    "crop_seconds": 2.5,
+    "precision": "float32",
+    "batch_size": 64,
+    "micro_batch_size": 64,
+    "eval_batch_size": 64,
+    "epochs": 100,
+    "learning_rate": 0.001,
+    "weight_decay": 0.001,
+    "classification_loss": "bce",
+    "seed": 42
+  },
+  "arms": {
+    "bce": {
+      "rdrop_weight": 0,
+      "rdrop_ramp_epochs": 0,
+      "initial_checkpoint": null
+    },
+    "rdrop": {
+      "rdrop_weight": 5,
+      "rdrop_ramp_epochs": 3,
+      "initial_checkpoint": null
+    },
+    "ecg-cast": {
+      "rdrop_weight": 5,
+      "rdrop_ramp_epochs": 3,
+      "initial_checkpoint": {
+        "epoch": 20,
+        "path": "checkpoints/ecg-cast.pt",
+        "sha256": "2dcb4e306b89425384a26f9b7e98cc2277e530e6e51849bd74215c537b182fe3",
+        "source_label_count": 86
+      }
+    }
+  }
+}

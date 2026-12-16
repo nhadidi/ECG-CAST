@@ -1,0 +1,4 @@
+/checkpoints/ecg-cast.pt filter=lfs diff=lfs merge=lfs -text
+# Preserve trailing whitespace in the exact upstream sources.
+/ecg_cast/models/vendor/clinical_ts/models/s42.py whitespace=-blank-at-eol
+/ecg_cast/models/vendor/clinical_ts/models/s4_model.py whitespace=-blank-at-eol

@@ -1,0 +1,17 @@
+{
+  "native": {
+    "class_groups.json": "c8415bb1652234b89f9e7a018a4b89cd6d1e9e12a176a203b9cba7d4374c4525",
+    "classes.json": "d863fe69403bcd96d9f7d76bda652c2ed33e2c7c22352c10a22a7f06f9f7e35c",
+    "diagnostic_mappings.json": "63c694093be94f2cd9bc87ed79878edd92fa18e57cc64e287c55c825f1234b86",
+    "label_vocabulary.json": "4a5a7de8c2c551d04352200498c1a65d3a54ce1a95d81932760b17227f4f3c8e",
+    "records.csv": "0391a8529764ecea207dfb43e9dbc4b789fe51bdfb8cbaf454ffd215ca28a2c7",
+    "signals.npy": "4a717e878a81d6955af78a444100869fc9921782f9d172e71b466fd6feb5474e",
+    "splits.npz": "5f5ebfc8001a7096dc382f4707dc69d2fc6ea38bd6174c9f268f1a3dc18c3b33",
+    "targets.npy": "18840be2954b8d64145962d8b4493eead37a70463d0bd6601da90d8a80f40363"
+  },
+  "caches": {
+    "validation_crops.npy": "0af2a9f7a428c6eec73092d42ef9b015742640fa45a8c04ae9793146842ca2ad",
+    "test_crops.npy": "60cc5612959f4e50246e156e665730295c5111828fe6c8b4ec859ebe2797f2d5",
+    "provenance250.json": "b0de3833bd61af4541ec635318f20a5452db7e6cbccc04efcc143a05a97591b9"
+  }
+}

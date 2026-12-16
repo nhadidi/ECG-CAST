@@ -1,0 +1,23 @@
+{
+  "name": "ecg_cast_mimic_machine_reports_s4_250hz_ddp4_seed42",
+  "seed": 42,
+  "epochs": 20,
+  "world_size": 4,
+  "global_batch_size": 64,
+  "eval_batch_size_per_rank": 64,
+  "data_workers_per_rank": 4,
+  "learning_rate": 0.001,
+  "weight_decay": 0.001,
+  "rdrop_weight": 5,
+  "rdrop_ramp_epochs": 3,
+  "model": "4-layer 250 Hz S4, FP32",
+  "loss": "Masked mean BCE and symmetric R-Drop KL over all observed outputs in the global batch",
+  "initialization": "from_scratch",
+  "cohort": "Frozen MIMIC-IV-ECG cohort with 86 machine-report targets and patient-disjoint splits",
+  "selection": "Highest validation macro AUROC over labels with defined AUROC. Evaluate held-out test after 20 epochs.",
+  "model_hz": 250,
+  "source_hz": 500,
+  "crop_seconds": 2.5,
+  "precision": "float32",
+  "s4_layers": 4
+}

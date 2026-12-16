@@ -1,0 +1,59 @@
+{
+  "cpsc2018": {
+    "name": "CPSC 2018",
+    "release_directory": "cpsc_2018",
+    "source_records": 6877,
+    "checksum_spaces": 2,
+    "file_pattern": "training/cpsc_2018/g[1-7]/A[0-9]{4}\\.(?:hea|mat)",
+    "workbook_sheet": "CPSC",
+    "mapping_sha256": "f82e4f93ad6049ce49a384f10822f10fe911ac6b8187329cc38fb5f09ccf118b",
+    "targets": 9,
+    "expected_count": 6867,
+    "count_positive_only": true,
+    "minimum_samples": 5000,
+    "reject_short_records": false,
+    "label_overrides": {
+      "106068003": "ARH"
+    },
+    "signal_aliases": {},
+    "checksum_sha256": "8f44917ff2c28c74e9cbe8a97ac9cbd0815519226842ae803cce4f0cca00a075"
+  },
+  "georgia": {
+    "name": "Georgia",
+    "release_directory": "georgia",
+    "source_records": 10344,
+    "checksum_spaces": 2,
+    "file_pattern": "training/georgia/g(?:[1-9]|10|11)/E[0-9]{5}\\.(?:hea|mat)",
+    "workbook_sheet": "G12EC",
+    "mapping_sha256": "fa7614b99212a5b74bcae4df958b83bed430d76f33de8af632c801baee0486bd",
+    "targets": 50,
+    "expected_count": 10286,
+    "count_positive_only": false,
+    "minimum_samples": 5000,
+    "reject_short_records": false,
+    "label_overrides": {},
+    "signal_aliases": {},
+    "checksum_sha256": "9ffe1a9cf0f06edca5e2deb8d2f1746395a6f457799e6fc3c76cfe55881cd932"
+  },
+  "ningbo": {
+    "name": "Ningbo",
+    "release_directory": "ningbo",
+    "source_records": 34905,
+    "checksum_spaces": 1,
+    "file_pattern": "training/ningbo/g[0-9]+/(?:JS[0-9]{5}|S23074)\\.(?:hea|mat)",
+    "workbook_sheet": "Ningbo",
+    "mapping_sha256": "28edca43a8ec535f6711cdab41e443dee27f28117ddd196ff5a20d0d579603d0",
+    "targets": 68,
+    "expected_count": 34808,
+    "count_positive_only": false,
+    "minimum_samples": 1250,
+    "reject_short_records": true,
+    "label_overrides": {
+      "106068003": "ARH"
+    },
+    "signal_aliases": {
+      "S23074": "JS23074.mat"
+    },
+    "checksum_sha256": "106cc0c2a572d188980d60e94ba91a29b4622a074efca4fc16348f3321f18fb9"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "upstream": "assets/ecg-fm-benchmarking",
+  "tasks": {
+    "cpsc": {
+      "data_root": "assets/datasets/cpsc",
+      "input_receipt": "assets/datasets/cpsc/data_receipt.json"
+    },
+    "ptbxl_all": {
+      "data_root": "assets/datasets/ptbxl_all",
+      "input_receipt": "assets/datasets/ptbxl_all/data_receipt.json"
+    },
+    "ptbxl_sub": {
+      "data_root": "assets/datasets/ptbxl_sub",
+      "input_receipt": "assets/datasets/ptbxl_sub/data_receipt.json"
+    },
+    "ptbxl_super": {
+      "data_root": "assets/datasets/ptbxl_super",
+      "input_receipt": "assets/datasets/ptbxl_super/data_receipt.json"
+    },
+    "echonext": {
+      "data_root": "assets/datasets/echonext",
+      "input_receipt": "assets/datasets/echonext/data_receipt.json"
+    },
+    "zzupecg": {
+      "data_root": "assets/datasets/zzupecg",
+      "input_receipt": "assets/datasets/zzupecg/data_receipt.json"
+    },
+    "cpsc2018": {
+      "data_root": "assets/datasets/cpsc2018",
+      "input_receipt": "assets/datasets/cpsc2018/data_receipt.json"
+    },
+    "georgia": {
+      "data_root": "assets/datasets/georgia",
+      "input_receipt": "assets/datasets/georgia/data_receipt.json"
+    },
+    "chapman": {
+      "data_root": "assets/datasets/chapman",
+      "input_receipt": "assets/datasets/chapman/data_receipt.json"
+    },
+    "sph": {
+      "data_root": "assets/datasets/sph",
+      "input_receipt": "assets/datasets/sph/data_receipt.json"
+    },
+    "ningbo": {
+      "data_root": "assets/datasets/ningbo",
+      "input_receipt": "assets/datasets/ningbo/data_receipt.json"
+    }
+  },
+  "weights": {
+    "ecg_cpc": {
+      "checkpoint": "assets/weights/last_11597276.ckpt",
+      "config": "assets/weights/config_last_11597276_ckpt.yaml",
+      "ptbxl_metadata": "assets/datasets/ptbxl_all"
+    },
+    "ecg_founder": {
+      "checkpoint": "assets/weights/12_lead_ECGFounder.pth"
+    },
+    "ecg_jepa": {
+      "checkpoint": "assets/weights/multiblock_epoch100.pth"
+    }
+  }
+}

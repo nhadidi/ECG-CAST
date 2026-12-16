@@ -1,0 +1,555 @@
+{
+  "schema_version": 1,
+  "tasks": {
+    "chapman": {
+      "relative_manifest_path": "manifests/expected_inputs.json",
+      "separate_test_receipt": false,
+      "files": [
+        {
+          "relative_path": "chapman250/processed/classes.json",
+          "role": "metadata",
+          "bytes": 398,
+          "sha256": "a387d47e6d20c3a90ed138dc71d0a7f9137ef282752c152f3447b7b294bc983f"
+        },
+        {
+          "relative_path": "chapman250/processed/records.csv",
+          "role": "metadata",
+          "bytes": 466241,
+          "sha256": "390fa9d4b3f92ed50adce31cf6827cac43c468bbbaae18e713194cb76fcd39a8"
+        },
+        {
+          "relative_path": "chapman250/processed/rhythm_classes.json",
+          "role": "metadata",
+          "bytes": 81,
+          "sha256": "f2e52ee78736f1ec01609b157ed954451cea3c3b2a5fb5175f9d883e25c29ac7"
+        },
+        {
+          "relative_path": "chapman250/processed/signals.npy",
+          "role": "train",
+          "bytes": 2555040128,
+          "sha256": "4bf4a27845a01465390828ae7d7bae3fb856ecddbd333f44b9bd9bba8b9f45c4"
+        },
+        {
+          "relative_path": "chapman250/processed/splits.npz",
+          "role": "metadata",
+          "bytes": 85924,
+          "sha256": "18f8570b5f04040424081735d4e6c010d4fb875b901d97ffa515da0e6d1e8614"
+        },
+        {
+          "relative_path": "chapman250/processed/targets.npy",
+          "role": "metadata",
+          "bytes": 1788656,
+          "sha256": "c082cdfcd7fae2707721bdbeba3cf12dfbfbfa8c815f3a07d252734fe8f06fd3"
+        },
+        {
+          "relative_path": "chapman250/processed/test_crops.npy",
+          "role": "test",
+          "bytes": 127680128,
+          "sha256": "cf2eb03cb3e4aeb71d4a0d5f63960464d22c43df8e7cb52087af29a4e67e5f45"
+        },
+        {
+          "relative_path": "chapman250/processed/validation_crops.npy",
+          "role": "validation",
+          "bytes": 127440128,
+          "sha256": "ad3b9b7448401902c42b28f3111f869e2253366c116e0025a529ac4cc2c5ba9b"
+        }
+      ]
+    },
+    "cpsc": {
+      "relative_manifest_path": "manifests/expected_inputs.json",
+      "separate_test_receipt": true,
+      "files": [
+        {
+          "relative_path": "cpsc250/processed/class_groups.json",
+          "role": "metadata",
+          "bytes": 272,
+          "sha256": "e288341918d54321f3fd2db765dc6374381d2406eb683169101a994602ef995b"
+        },
+        {
+          "relative_path": "cpsc250/processed/classes.json",
+          "role": "metadata",
+          "bytes": 963,
+          "sha256": "b4257d2554c12e9446f91319d34eb5eca7e68912b90fa1972ff85d5907c3a391"
+        },
+        {
+          "relative_path": "cpsc250/processed/records.csv",
+          "role": "metadata",
+          "bytes": 83090,
+          "sha256": "4fc107e4978d98d1fc3362bd859dc4b94a9728ea260ad7dc4298410bdca0b1c7"
+        },
+        {
+          "relative_path": "cpsc250/processed/splits.npz",
+          "role": "metadata",
+          "bytes": 28284,
+          "sha256": "f752931c6ad41499582e9d0f8554d5f996c30e01111d0b56224449d080f24a52"
+        },
+        {
+          "relative_path": "cpsc250/processed/targets.npy",
+          "role": "metadata",
+          "bytes": 454340,
+          "sha256": "72ceb86c18f369133bed04d94b9d7572615f0f8ceca5f76105378fa9d398a730"
+        },
+        {
+          "relative_path": "cpsc250/processed/test_250_map.npz",
+          "role": "test",
+          "bytes": 33600,
+          "sha256": "a4ba655061ac3b42c67a60582f1394513b6593c8693bd887a731ad9fb3b5e83d"
+        },
+        {
+          "relative_path": "cpsc250/processed/test_250_windows.npy",
+          "role": "test",
+          "bytes": 62010128,
+          "sha256": "1c5dba42cebf1825c04afc5a28a26b15e1bc17317e2e4ae27a39207f983a23af"
+        },
+        {
+          "relative_path": "cpsc250/processed/validation_250_map.npz",
+          "role": "validation",
+          "bytes": 34432,
+          "sha256": "a78c57a522250ee6c5691a6801e4108d89adb3311ebe67772b072e88fc221abb"
+        },
+        {
+          "relative_path": "cpsc250/processed/validation_250_windows.npy",
+          "role": "validation",
+          "bytes": 63570128,
+          "sha256": "a969331664bc8c21e90fb37ab1d92a10d975d0cfb32e1fcbd7e0b2747a15ec76"
+        }
+      ],
+      "cpsc_train_native500": {
+        "files": 2755,
+        "ordered_relative_path_bytes_sha256_list_digest": "3b9d4b1f1cf9cd9ca82301d5599f54e9b0aa36cb4b9b17986c42bff640e73ba4"
+      }
+    },
+    "cpsc2018": {
+      "relative_manifest_path": "manifests/expected_inputs.json",
+      "separate_test_receipt": false,
+      "files": [
+        {
+          "relative_path": "cpsc2018250/processed/classes.json",
+          "role": "metadata",
+          "bytes": 229,
+          "sha256": "4cb499a59273e2d60b8f30744b80f7df9d3ace40e1ea5a188c8e8c7d79f28864"
+        },
+        {
+          "relative_path": "cpsc2018250/processed/records.csv",
+          "role": "metadata",
+          "bytes": 157996,
+          "sha256": "659354aceea5bb35e865c4268efc28aa279c0ae3491e1d99aec42058663adf26"
+        },
+        {
+          "relative_path": "cpsc2018250/processed/signals.npy",
+          "role": "train",
+          "bytes": 2630039744,
+          "sha256": "bd97da54855f294f1ddd4f3ca11f9f4e9c622938d848f58ddd9cb5ca3d5e8d35"
+        },
+        {
+          "relative_path": "cpsc2018250/processed/splits.npz",
+          "role": "metadata",
+          "bytes": 55692,
+          "sha256": "7a4412b60e3be6bf8ca052edbff6a3abb4ae1a853367c85e4cd9e4f09acec38a"
+        },
+        {
+          "relative_path": "cpsc2018250/processed/targets.npy",
+          "role": "metadata",
+          "bytes": 247340,
+          "sha256": "38875ca07649a28f3f42448021a5296ec62295d853549f450fb455f17d20575f"
+        },
+        {
+          "relative_path": "cpsc2018250/processed/test_crops.npy",
+          "role": "test",
+          "bytes": 125160128,
+          "sha256": "03aafa4d6a088bf537a6ecb558f383e1e206a13ebe2b923abfde8924887ce0c8"
+        },
+        {
+          "relative_path": "cpsc2018250/processed/validation_crops.npy",
+          "role": "validation",
+          "bytes": 127200128,
+          "sha256": "1b9ba56db87bd5a720939f07b6cf9c766e2cdd249ba3e4c8247acdd0c7baaed1"
+        }
+      ]
+    },
+    "echonext": {
+      "relative_manifest_path": "manifests/expected_inputs.json",
+      "separate_test_receipt": true,
+      "files": [
+        {
+          "relative_path": "echonext250/processed/train_finite_input_mask.npy",
+          "role": "train",
+          "bytes": 72603,
+          "sha256": "cb21673a7eae2c5c6a10cb8ba17fe1cc72cbc0368c6d21d722466175089de864"
+        },
+        {
+          "relative_path": "echonext250/processed/val_finite_input_mask.npy",
+          "role": "validation",
+          "bytes": 4754,
+          "sha256": "2495fb2b209b342b0abe250bcbef0b5938776b5e48f217ea7e57d318f8c29017"
+        },
+        {
+          "relative_path": "echonext250/raw/EchoNext_test_waveforms.npy",
+          "role": "test",
+          "bytes": 1306080128,
+          "sha256": "b14cab8db693bebfb6b05a8a742c7860f7877a0c0925d79c9a7a09c9d9f8cf3a"
+        },
+        {
+          "relative_path": "echonext250/raw/EchoNext_train_waveforms.npy",
+          "role": "train",
+          "bytes": 17394000128,
+          "sha256": "f966bb602f937f3b9b67e17844502090f05daafbe18ddbb6ad28ae84cd921fa3"
+        },
+        {
+          "relative_path": "echonext250/raw/EchoNext_val_waveforms.npy",
+          "role": "validation",
+          "bytes": 1110240128,
+          "sha256": "28db271370327dbc705758971d9566196b39b5de01c5016afd211e5deead72bc"
+        },
+        {
+          "relative_path": "echonext250/raw/echonext_metadata_100k.csv",
+          "role": "metadata",
+          "bytes": 17493749,
+          "sha256": "a1fb9f1a4d5fa2ea7238fe70247a2b8ad8a13d7b3ed9ee3685dd40871fac3c1f"
+        }
+      ]
+    },
+    "georgia": {
+      "relative_manifest_path": "manifests/expected_inputs.json",
+      "separate_test_receipt": false,
+      "files": [
+        {
+          "relative_path": "georgia250/processed/classes.json",
+          "role": "metadata",
+          "bytes": 1411,
+          "sha256": "0a8ee8e8a4c194e0e9499f3cc1a57213058fae1274e35c7132028f0160c6a4b1"
+        },
+        {
+          "relative_path": "georgia250/processed/records.csv",
+          "role": "metadata",
+          "bytes": 244681,
+          "sha256": "4dbeff433ef2215dc88b07b2078a585adb627650f55c4b55caac7977ce1a56d9"
+        },
+        {
+          "relative_path": "georgia250/processed/signals.npy",
+          "role": "train",
+          "bytes": 2468640128,
+          "sha256": "72fc45553e89c68aa18e86af8a8f67b50659f0b60a0d638d3756a55bdd853e68"
+        },
+        {
+          "relative_path": "georgia250/processed/splits.npz",
+          "role": "metadata",
+          "bytes": 83044,
+          "sha256": "deddfddff3700ccec8682a1f66caf6dfe926628be6052206ee76dace78504e7e"
+        },
+        {
+          "relative_path": "georgia250/processed/targets.npy",
+          "role": "metadata",
+          "bytes": 2057328,
+          "sha256": "ff5deb0a5014bb1b40a29ebffc7183fc7b7c93e3fee16ba02911ac0ea995d365"
+        },
+        {
+          "relative_path": "georgia250/processed/test_crops.npy",
+          "role": "test",
+          "bytes": 123360128,
+          "sha256": "aaca7b5fb04da4739009ca30a871203c12f2b414ce53a6beecaabc36e0b016f2"
+        },
+        {
+          "relative_path": "georgia250/processed/validation_crops.npy",
+          "role": "validation",
+          "bytes": 125400128,
+          "sha256": "de052d25cd82755176951dd8cdcccd6a068e626a94d303c4dd6f0b065778e6c8"
+        }
+      ]
+    },
+    "ningbo": {
+      "relative_manifest_path": "manifests/expected_inputs.json",
+      "separate_test_receipt": false,
+      "files": [
+        {
+          "relative_path": "ningbo250/processed/classes.json",
+          "role": "metadata",
+          "bytes": 675,
+          "sha256": "a2824026e84f653447184aa9ef4245cc54d991c2d940f9ff1d57130e2afdf9fb"
+        },
+        {
+          "relative_path": "ningbo250/processed/records.csv",
+          "role": "metadata",
+          "bytes": 882824,
+          "sha256": "b198ca92f5e8fd146fa7317cab20b2d9a1202bbdc9de5d3004e2048b2fa3d980"
+        },
+        {
+          "relative_path": "ningbo250/processed/signals.npy",
+          "role": "train",
+          "bytes": 8353920128,
+          "sha256": "6def15fec5986def2527e11964deaee73f80cf48c2fed4d1324e24792e1bfecb"
+        },
+        {
+          "relative_path": "ningbo250/processed/splits.npz",
+          "role": "metadata",
+          "bytes": 279220,
+          "sha256": "dd01b3ef8a026233b955e7e56bc2b40a06d44fa2a8e2edcb57d49670e36935d9"
+        },
+        {
+          "relative_path": "ningbo250/processed/targets.npy",
+          "role": "metadata",
+          "bytes": 9467904,
+          "sha256": "f522a7aa00270ad56f527671d06d54e663541479387ea1cd55a83d42bc672882"
+        },
+        {
+          "relative_path": "ningbo250/processed/test_crops.npy",
+          "role": "test",
+          "bytes": 417840128,
+          "sha256": "ff3142ecad26dd5ddf8abe2ee37daee3a7147f7e06791103ca54ad3e6f29d1b0"
+        },
+        {
+          "relative_path": "ningbo250/processed/validation_crops.npy",
+          "role": "validation",
+          "bytes": 418800128,
+          "sha256": "b6b77a9b0a27d56d98cdd14c8d709d6cc1e5226f75a8153ae959b23f02bf89d8"
+        }
+      ]
+    },
+    "ptbxl": {
+      "relative_manifest_path": "manifests/ptbxl_expected_inputs.json",
+      "separate_test_receipt": true,
+      "files": [
+        {
+          "relative_path": "ptbxl250/processed/class_groups.json",
+          "role": "metadata",
+          "bytes": 1222,
+          "sha256": "c8415bb1652234b89f9e7a018a4b89cd6d1e9e12a176a203b9cba7d4374c4525"
+        },
+        {
+          "relative_path": "ptbxl250/processed/classes.json",
+          "role": "metadata",
+          "bytes": 734,
+          "sha256": "d863fe69403bcd96d9f7d76bda652c2ed33e2c7c22352c10a22a7f06f9f7e35c"
+        },
+        {
+          "relative_path": "ptbxl250/processed/diagnostic_mappings.json",
+          "role": "metadata",
+          "bytes": 1782,
+          "sha256": "63c694093be94f2cd9bc87ed79878edd92fa18e57cc64e287c55c825f1234b86"
+        },
+        {
+          "relative_path": "ptbxl250/processed/label_vocabulary.json",
+          "role": "metadata",
+          "bytes": 4629,
+          "sha256": "4a5a7de8c2c551d04352200498c1a65d3a54ce1a95d81932760b17227f4f3c8e"
+        },
+        {
+          "relative_path": "ptbxl250/processed/records.csv",
+          "role": "metadata",
+          "bytes": 1155595,
+          "sha256": "0391a8529764ecea207dfb43e9dbc4b789fe51bdfb8cbaf454ffd215ca28a2c7"
+        },
+        {
+          "relative_path": "ptbxl250/processed/signals.npy",
+          "role": "train",
+          "bytes": 5231760128,
+          "sha256": "4a717e878a81d6955af78a444100869fc9921782f9d172e71b466fd6feb5474e"
+        },
+        {
+          "relative_path": "ptbxl250/processed/splits.npz",
+          "role": "metadata",
+          "bytes": 175148,
+          "sha256": "5f5ebfc8001a7096dc382f4707dc69d2fc6ea38bd6174c9f268f1a3dc18c3b33"
+        },
+        {
+          "relative_path": "ptbxl250/processed/targets.npy",
+          "role": "metadata",
+          "bytes": 6191044,
+          "sha256": "18840be2954b8d64145962d8b4493eead37a70463d0bd6601da90d8a80f40363"
+        },
+        {
+          "relative_path": "ptbxl250/processed/test_crops.npy",
+          "role": "test",
+          "bytes": 263760128,
+          "sha256": "60cc5612959f4e50246e156e665730295c5111828fe6c8b4ec859ebe2797f2d5"
+        },
+        {
+          "relative_path": "ptbxl250/processed/validation_crops.npy",
+          "role": "validation",
+          "bytes": 261960128,
+          "sha256": "0af2a9f7a428c6eec73092d42ef9b015742640fa45a8c04ae9793146842ca2ad"
+        }
+      ]
+    },
+    "ptbxl_sub": {
+      "relative_manifest_path": "manifests/ptbxl_sub_expected_inputs.json",
+      "separate_test_receipt": true,
+      "files": [
+        {
+          "relative_path": "ptbxl250_sub/processed/classes.json",
+          "role": "metadata",
+          "bytes": 242,
+          "sha256": "148196a134c21a0c017d34959d4a7ada7b9fa7aff31348f0db84f6ff239db1a7"
+        },
+        {
+          "relative_path": "ptbxl250_sub/processed/records.csv",
+          "role": "metadata",
+          "bytes": 1155595,
+          "sha256": "0391a8529764ecea207dfb43e9dbc4b789fe51bdfb8cbaf454ffd215ca28a2c7"
+        },
+        {
+          "relative_path": "ptbxl250_sub/processed/signals.npy",
+          "role": "train",
+          "bytes": 5231760128,
+          "sha256": "4a717e878a81d6955af78a444100869fc9921782f9d172e71b466fd6feb5474e"
+        },
+        {
+          "relative_path": "ptbxl250_sub/processed/splits.npz",
+          "role": "metadata",
+          "bytes": 175148,
+          "sha256": "5f5ebfc8001a7096dc382f4707dc69d2fc6ea38bd6174c9f268f1a3dc18c3b33"
+        },
+        {
+          "relative_path": "ptbxl250_sub/processed/targets.npy",
+          "role": "metadata",
+          "bytes": 2005636,
+          "sha256": "2f689cbd52b6b0c1e4603763d1221973f7ddfb7c9845b9ccf0db38ce329d15ab"
+        },
+        {
+          "relative_path": "ptbxl250_sub/processed/test_crops.npy",
+          "role": "test",
+          "bytes": 263760128,
+          "sha256": "60cc5612959f4e50246e156e665730295c5111828fe6c8b4ec859ebe2797f2d5"
+        },
+        {
+          "relative_path": "ptbxl250_sub/processed/validation_crops.npy",
+          "role": "validation",
+          "bytes": 261960128,
+          "sha256": "0af2a9f7a428c6eec73092d42ef9b015742640fa45a8c04ae9793146842ca2ad"
+        }
+      ]
+    },
+    "ptbxl_super": {
+      "relative_manifest_path": "manifests/ptbxl_super_expected_inputs.json",
+      "separate_test_receipt": true,
+      "files": [
+        {
+          "relative_path": "ptbxl250_super/processed/classes.json",
+          "role": "metadata",
+          "bytes": 48,
+          "sha256": "8bf87ca2133a40ae2ba1c4f0ce3aa953ab697a4067472ae7601c925ebe30a4a3"
+        },
+        {
+          "relative_path": "ptbxl250_super/processed/records.csv",
+          "role": "metadata",
+          "bytes": 1155595,
+          "sha256": "0391a8529764ecea207dfb43e9dbc4b789fe51bdfb8cbaf454ffd215ca28a2c7"
+        },
+        {
+          "relative_path": "ptbxl250_super/processed/signals.npy",
+          "role": "train",
+          "bytes": 5231760128,
+          "sha256": "4a717e878a81d6955af78a444100869fc9921782f9d172e71b466fd6feb5474e"
+        },
+        {
+          "relative_path": "ptbxl250_super/processed/splits.npz",
+          "role": "metadata",
+          "bytes": 175148,
+          "sha256": "5f5ebfc8001a7096dc382f4707dc69d2fc6ea38bd6174c9f268f1a3dc18c3b33"
+        },
+        {
+          "relative_path": "ptbxl250_super/processed/targets.npy",
+          "role": "metadata",
+          "bytes": 436108,
+          "sha256": "98d0a3f271df7c872a5dead12d2ab4fe717a976c7396fa660f6b7e4e8340f51a"
+        },
+        {
+          "relative_path": "ptbxl250_super/processed/test_crops.npy",
+          "role": "test",
+          "bytes": 263760128,
+          "sha256": "60cc5612959f4e50246e156e665730295c5111828fe6c8b4ec859ebe2797f2d5"
+        },
+        {
+          "relative_path": "ptbxl250_super/processed/validation_crops.npy",
+          "role": "validation",
+          "bytes": 261960128,
+          "sha256": "0af2a9f7a428c6eec73092d42ef9b015742640fa45a8c04ae9793146842ca2ad"
+        }
+      ]
+    },
+    "sph": {
+      "relative_manifest_path": "manifests/expected_inputs.json",
+      "separate_test_receipt": false,
+      "files": [
+        {
+          "relative_path": "sph250/processed/classes.json",
+          "role": "metadata",
+          "bytes": 301,
+          "sha256": "ddabe0b0a68be79515d47fca227e5506772ff71b284b395966254f694efa658a"
+        },
+        {
+          "relative_path": "sph250/processed/records.csv",
+          "role": "metadata",
+          "bytes": 778927,
+          "sha256": "4239bcbee3f2b241c9a8a5531f8cd043ef85f7f240f9c20b74289dcdd932ec2a"
+        },
+        {
+          "relative_path": "sph250/processed/signals.npy",
+          "role": "train",
+          "bytes": 6746616128,
+          "sha256": "7dae2a58f0f3c4473fcac4b7510e429d4034e14397b169cc6abaa5a3bb719671"
+        },
+        {
+          "relative_path": "sph250/processed/splits.npz",
+          "role": "metadata",
+          "bytes": 206916,
+          "sha256": "1dce55dc4fc364350a796edbc96674117704aaa8a737c962b42149b89a2834f4"
+        },
+        {
+          "relative_path": "sph250/processed/targets.npy",
+          "role": "metadata",
+          "bytes": 3607928,
+          "sha256": "219ac6c2d1c2124060642d17b1e31d5505e13eec4184e1fa621fbd504a9771d0"
+        },
+        {
+          "relative_path": "sph250/processed/test_crops.npy",
+          "role": "test",
+          "bytes": 327060128,
+          "sha256": "edc833076f00ceac8c13be7b93ca0afbceffb5e7aa96655dd8b38be91f7f12a6"
+        },
+        {
+          "relative_path": "sph250/processed/validation_crops.npy",
+          "role": "validation",
+          "bytes": 325350128,
+          "sha256": "e4635af7203a92ade4c87d42e0bff98bedccfbc95478a55ba3bfee90a1bfae0f"
+        }
+      ]
+    },
+    "zzupecg": {
+      "relative_manifest_path": "manifests/expected_inputs.json",
+      "separate_test_receipt": true,
+      "files": [
+        {
+          "relative_path": "zzupecg250/processed/classes.json",
+          "role": "metadata",
+          "bytes": 1654,
+          "sha256": "38cbe6322ff015fa1435aabdb45d5628b62dcf30b07b3c8bfa839a7a8d91e581"
+        },
+        {
+          "relative_path": "zzupecg250/processed/records.csv",
+          "role": "metadata",
+          "bytes": 434884,
+          "sha256": "c797444e81be0a3545d51605f9b49f0c92c6e67930e091e32b08399460d215de"
+        },
+        {
+          "relative_path": "zzupecg250/processed/signals.npy",
+          "role": "train",
+          "bytes": 7925472128,
+          "sha256": "92379d73aac1d09a29f0c37f81c3b4a9980220db3e065bfaa0edeb4bc5f8210e"
+        },
+        {
+          "relative_path": "zzupecg250/processed/splits.npz",
+          "role": "metadata",
+          "bytes": 99380,
+          "sha256": "fe2835a37020ea8218ae51d29e68f54fc8fbe5f73b6c42a6e162f34aacd35f63"
+        },
+        {
+          "relative_path": "zzupecg250/processed/targets.npy",
+          "role": "metadata",
+          "bytes": 2860224,
+          "sha256": "cad7eda6fa8a2694c1aa4cc5031dede79234684ae19085cbf6c85ece21a14b4d"
+        }
+      ]
+    }
+  }
+}

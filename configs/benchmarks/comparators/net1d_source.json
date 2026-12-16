@@ -1,0 +1,27 @@
+{
+  "upstream_commit": "238409835ef55358a10bbc3459dfa9aaa91ad5e5",
+  "upstream_source": "code/clinical_ts/models/ecg_foundation_models/ecg_founder.py",
+  "upstream_constructor": "code/main_lite_ecg.py:202",
+  "upstream_protocol": "run.sh and code/main_lite.py",
+  "files_sha256": {
+    "ecg_founder.py": "e0971554a22e4f50d0b377542796f5bad5e8e6cdc00ce6171d26e7270bc35b43"
+  },
+  "upstream_protocol_sha256": {
+    "run.sh": "1ca474326ac375c773dc8cbcacaf9e9d7c04fa4ee296a6a60f4b0615cad85d19",
+    "code/main_lite.py": "c8246ed25a35492bdabc5c9c3eb2cf285c66872168f262a069ac425be13c36db",
+    "code/main_lite_ecg.py": "57fc09d08001aab148ab95cf4c87e037d523fbea9448443e593d72d00ddbe295"
+  },
+  "constructor": {
+    "in_channels": 12,
+    "base_filters": 64,
+    "ratio": 1,
+    "filter_list": [64, 160, 160, 400, 400, 1024, 1024],
+    "m_blocks_list": [2, 2, 2, 3, 3, 4, 4],
+    "kernel_size": 16,
+    "stride": 2,
+    "groups_width": 16,
+    "verbose": false,
+    "use_bn": false,
+    "use_do": false
+  }
+}

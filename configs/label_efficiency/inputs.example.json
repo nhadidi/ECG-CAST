@@ -1,0 +1,16 @@
+{
+  "upstream": "assets/ecg-fm-benchmarking",
+  "weights": {
+    "ecg_cpc": {
+      "checkpoint": "assets/last_11597276.ckpt",
+      "config": "assets/config_last_11597276_ckpt.yaml",
+      "ptbxl_metadata": "assets/ptbxl-all-native"
+    },
+    "ecg_jepa": {
+      "checkpoint": "assets/multiblock_epoch100.pth"
+    },
+    "ecg_founder": {
+      "checkpoint": "assets/12_lead_ECGFounder.pth"
+    }
+  }
+}

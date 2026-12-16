@@ -1,0 +1,12 @@
+{
+  "dataset": "MIMIC-IV-ECG",
+  "version": "1.0",
+  "source_page": "https://physionet.org/content/mimic-iv-ecg/1.0/",
+  "archive": {
+    "url": "https://physionet.org/content/mimic-iv-ecg/get-zip/1.0/",
+    "zip_root": "mimic-iv-ecg-diagnostic-electrocardiogram-matched-subset-1.0",
+    "bytes": 36295288053,
+    "sha256": "a2de85148e34984baca84460026ab439535d478233a638d521d4c2934b0d168f",
+    "manifest_sha256": "bbc9b43e6eb5861f8afe42639e85182e8905648592c393e18217ffb3593646e4"
+  }
+}

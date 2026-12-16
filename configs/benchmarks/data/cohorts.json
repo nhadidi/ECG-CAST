@@ -1,0 +1,148 @@
+{
+  "upstream_commit": "238409835ef55358a10bbc3459dfa9aaa91ad5e5",
+  "datasets": {
+    "chapman": {
+      "name": "Chapman",
+      "release": "https://figshare.com/collections/ChapmanECG/4560497/2",
+      "source_hz": 500,
+      "runtime_root": "chapman250/processed/",
+      "ordered_classes": "classes/chapman/classes.json",
+      "targets": 42,
+      "split_sizes": {
+        "test": 1064,
+        "train": 8520,
+        "validation": 1062
+      }
+    },
+    "cpsc": {
+      "name": "CPSC-Extra",
+      "release": "https://physionet.org/content/challenge-2021/1.0.3/training/cpsc_extra/",
+      "source_hz": 500,
+      "runtime_root": "cpsc250/processed/",
+      "ordered_classes": "classes/cpsc/classes.json",
+      "targets": 33,
+      "split_sizes": {
+        "test": 345,
+        "train": 2755,
+        "validation": 341
+      }
+    },
+    "cpsc2018": {
+      "name": "CPSC 2018",
+      "release": "https://physionet.org/content/challenge-2021/1.0.3/training/cpsc_2018/",
+      "source_hz": 500,
+      "runtime_root": "cpsc2018250/processed/",
+      "ordered_classes": "classes/cpsc2018/classes.json",
+      "targets": 9,
+      "split_sizes": {
+        "test": 689,
+        "train": 5484,
+        "validation": 694
+      }
+    },
+    "echonext": {
+      "name": "EchoNext",
+      "release": "https://physionet.org/content/echonext/1.1.1/",
+      "source_hz": 250,
+      "runtime_root": "echonext250/",
+      "ordered_classes": "classes/echonext/classes.json",
+      "targets": 11,
+      "split_sizes": {
+        "test": 5442,
+        "train": 72475,
+        "validation": 4626
+      }
+    },
+    "georgia": {
+      "name": "Georgia",
+      "release": "https://physionet.org/content/challenge-2021/1.0.3/training/georgia/",
+      "source_hz": 500,
+      "runtime_root": "georgia250/processed/",
+      "ordered_classes": "classes/georgia/classes.json",
+      "targets": 50,
+      "split_sizes": {
+        "test": 1028,
+        "train": 8213,
+        "validation": 1045
+      }
+    },
+    "ningbo": {
+      "name": "Ningbo",
+      "release": "https://physionet.org/content/challenge-2021/1.0.3/training/ningbo/",
+      "source_hz": 500,
+      "runtime_root": "ningbo250/processed/",
+      "ordered_classes": "classes/ningbo/classes.json",
+      "targets": 68,
+      "split_sizes": {
+        "test": 3482,
+        "train": 27836,
+        "validation": 3490
+      }
+    },
+    "ptbxl": {
+      "name": "PTB-XL",
+      "release": "https://physionet.org/content/ptb-xl/1.0.3/",
+      "source_hz": 500,
+      "runtime_root": "ptbxl250/processed/",
+      "ordered_classes": "classes/ptbxl/classes.json",
+      "targets": 71,
+      "split_sizes": {
+        "test": 2198,
+        "train": 17418,
+        "validation": 2183
+      }
+    },
+    "ptbxl_sub": {
+      "name": "PTB-XL subclass",
+      "release": "https://physionet.org/content/ptb-xl/1.0.3/",
+      "source_hz": 500,
+      "runtime_root": "ptbxl250_sub/processed/",
+      "ordered_classes": "classes/ptbxl_sub/classes.json",
+      "targets": 23,
+      "split_sizes": {
+        "test": 2198,
+        "train": 17418,
+        "validation": 2183
+      }
+    },
+    "ptbxl_super": {
+      "name": "PTB-XL superclass",
+      "release": "https://physionet.org/content/ptb-xl/1.0.3/",
+      "source_hz": 500,
+      "runtime_root": "ptbxl250_super/processed/",
+      "ordered_classes": "classes/ptbxl_super/classes.json",
+      "targets": 5,
+      "split_sizes": {
+        "test": 2198,
+        "train": 17418,
+        "validation": 2183
+      }
+    },
+    "sph": {
+      "name": "SPH",
+      "release": "https://springernature.figshare.com/collections/5779802/1",
+      "source_hz": 500,
+      "runtime_root": "sph250/processed/",
+      "ordered_classes": "classes/sph/classes.json",
+      "targets": 35,
+      "split_sizes": {
+        "test": 2577,
+        "train": 20616,
+        "validation": 2577
+      }
+    },
+    "zzupecg": {
+      "name": "ZZU pECG",
+      "release": "https://doi.org/10.6084/m9.figshare.27078763.v1",
+      "source_hz": 500,
+      "runtime_root": "zzupecg250/processed/",
+      "ordered_classes": "classes/zzupecg/classes.json",
+      "targets": 58,
+      "split_sizes": {
+        "test": 1234,
+        "train": 9860,
+        "validation": 1234
+      }
+    }
+  }
+}

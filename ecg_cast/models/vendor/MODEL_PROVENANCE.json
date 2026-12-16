@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/AI4HealthUOL/ecg-fm-benchmarking",
+  "commit": "238409835ef55358a10bbc3459dfa9aaa91ad5e5",
+  "source_directory": "code/clinical_ts/models",
+  "files_sha256": {
+    "clinical_ts/models/s42.py": "298684528e467a0044fd391980adaf541dd728facd6c25ca3e54e797c2f4dccb",
+    "clinical_ts/models/s4_model.py": "97347e95427665171c22e42e29192779d54f3f97a765d574beb002d4963f78df"
+  },
+  "source_changes": "none; exact byte copies; empty package initializers added outside these files",
+  "backend": "upstream extension if available; otherwise original PyKeOps GPU cauchy_conj. No substitute backend."
+}

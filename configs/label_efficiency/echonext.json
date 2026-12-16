@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "seed": 42,
+  "epochs": 100,
+  "source_hz": 250,
+  "test_records": 5442,
+  "source_split_records": {
+    "train": 72475,
+    "validation": 4626,
+    "test": 5442
+  },
+  "source_release": "https://physionet.org/content/echonext/1.1.1/",
+  "outcomes": [
+    "lvef_lte_45_flag",
+    "lvwt_gte_13_flag",
+    "tricuspid_regurgitation_moderate_or_greater_flag",
+    "rv_systolic_dysfunction_moderate_or_greater_flag",
+    "pasp_gte_45_flag",
+    "tr_max_gte_32_flag"
+  ],
+  "outcome_indices": [
+    0,
+    1,
+    5,
+    7,
+    9,
+    10
+  ],
+  "raw_inputs": [
+    {
+      "dataset": "echonext",
+      "role": "metadata",
+      "bytes": 17493749,
+      "sha256": "a1fb9f1a4d5fa2ea7238fe70247a2b8ad8a13d7b3ed9ee3685dd40871fac3c1f",
+      "relative_path": "echonext_metadata_100k.csv"
+    },
+    {
+      "dataset": "echonext",
+      "role": "train",
+      "bytes": 17394000128,
+      "sha256": "f966bb602f937f3b9b67e17844502090f05daafbe18ddbb6ad28ae84cd921fa3",
+      "relative_path": "EchoNext_train_waveforms.npy"
+    },
+    {
+      "dataset": "echonext",
+      "role": "validation",
+      "bytes": 1110240128,
+      "sha256": "28db271370327dbc705758971d9566196b39b5de01c5016afd211e5deead72bc",
+      "relative_path": "EchoNext_val_waveforms.npy"
+    },
+    {
+      "dataset": "echonext",
+      "role": "test",
+      "bytes": 1306080128,
+      "sha256": "b14cab8db693bebfb6b05a8a742c7860f7877a0c0925d79c9a7a09c9d9f8cf3a",
+      "relative_path": "EchoNext_test_waveforms.npy"
+    }
+  ],
+  "cohorts": {
+    "1of128": {
+      "train_records": 204,
+      "validation_records": 36,
+      "subset_sha256": "e69900a9b18a8c8e277cc3de7dfacfefa1c2cc6e1c6803e4e1db8854d3a7b0a5",
+      "foundation_splits_sha256": "253c7c7b1a690a649325685b353acc8a0c96c53b386e88c477adf0a385b73c98"
+    },
+    "1of064": {
+      "train_records": 410,
+      "validation_records": 72,
+      "subset_sha256": "54299a7a8593d60b325170508cf56e508819a6dae005791be9b7612ca428a724",
+      "foundation_splits_sha256": "87269a156d4523341ffd5d1a80355bbbf19936a4790d395e34ca122152834105"
+    },
+    "1of032": {
+      "train_records": 819,
+      "validation_records": 145,
+      "subset_sha256": "b08fdee69deb3dc2e740d73dd03a6be1d2897813f486ac9f5c268ae5b637469d",
+      "foundation_splits_sha256": "9b5c22234f49fce8eb79b558fb3e44937472c95ba62ca99a2da8b8bc622d2128"
+    },
+    "1of016": {
+      "train_records": 1639,
+      "validation_records": 288,
+      "subset_sha256": "9fbf073c32548b49299d1146e9b000acb5430e0445a0462f8c704b8dd54eae29",
+      "foundation_splits_sha256": "cc7d298425b0b0c660f07e8af66959fe1a1eb906c1ed2612ddad02bc2e2d1a95"
+    },
+    "1of008": {
+      "train_records": 3277,
+      "validation_records": 578,
+      "subset_sha256": "454bfb8841cab94a249a0ea2c7d3c0792f5b5f507922a776e7eb8ab4f88ab1e1",
+      "foundation_splits_sha256": "14f7260ab0ce3654dd46e2cada6d109d9eb39865b9b7cda67cd89dbbbdc08f4a"
+    },
+    "1of004": {
+      "train_records": 6554,
+      "validation_records": 1156,
+      "subset_sha256": "daf73da0963701d66d41b69ebf027cf93b49c3888d0f5342906bbaff151df1ea",
+      "foundation_splits_sha256": "bf96eaa5079706726d359bbefb98f2cb6960a33969baf4d3dbe1481415b02995"
+    },
+    "1of002": {
+      "train_records": 13110,
+      "validation_records": 2312,
+      "subset_sha256": "ec2e66785cf094df33f045a5e7bd6ad3f178ec096334d015d394b8da2ed1da5f",
+      "foundation_splits_sha256": "81cb899b63d9bba727269e9ca970612e71630b71b968a86454d53846761ccfdb"
+    },
+    "1of001": {
+      "train_records": 26218,
+      "validation_records": 4626,
+      "subset_sha256": "f3c1c7752956a382771bd4348afa47e32fc2c712f882a5270c8cd54f3bf28a20",
+      "foundation_splits_sha256": "feb0711ed5a9e616258525280419d566e941b1446f2df713a14950a5548a671e"
+    }
+  },
+  "foundation_shared_files_sha256": {
+    "classes.json": "24c33c805b746b4d6edaf94c79ca502cf9239864f070d7946db2a1d3fabad9aa",
+    "targets.npy": "f1f0551ed3e7e2ec3086bd0742938519fc4412959137f18be4f84991371a4a8f"
+  },
+  "sampling": {
+    "paper_cohort_seed": 42,
+    "stratifier_seed": 0,
+    "training_seeds": [
+      42,
+      43,
+      44
+    ]
+  },
+  "s4_arms": {
+    "s4_scratch": "rdrop",
+    "s4_mimic_e20": "ecg-cast"
+  }
+}

@@ -1,0 +1,10 @@
+task,ecg_cpc,ecg_jepa,ecg_founder
+Ningbo,0.973,0.973,0.974
+CPSC 2018,0.969,0.974,0.966
+CPSC-Extra,0.898,0.897,0.906
+Georgia,0.913,0.918,0.920
+Chapman,0.962,0.972,0.968
+SPH,0.981,0.980,0.983
+PTB-XL (all),0.949,0.940,0.934
+ZZU pECG,0.892,0.911,0.898
+EchoNext,0.831,0.817,0.817
